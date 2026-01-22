@@ -1,0 +1,569 @@
+/* =====================================================
+   VisibleX - Comparison Page Styles
+   ===================================================== */
+
+/* Page Hero */
+.page-hero {
+    background: var(--black);
+    color: var(--white);
+    padding: 10rem 0 4rem;
+    text-align: center;
+    border-bottom: var(--border-cartoon);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255, 107, 0, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 107, 0, 0.1) 0%, transparent 40%);
+}
+
+.page-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.page-hero h1 {
+    margin-bottom: 1rem;
+}
+
+.page-hero .hero-subtitle {
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Quick Answer Box - GEO Optimized */
+.quick-answer {
+    background: var(--orange-500);
+    padding: 3rem 0;
+    border-bottom: var(--border-cartoon);
+}
+
+.answer-box {
+    background: var(--white);
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon);
+    padding: 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.answer-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+}
+
+.answer-content h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: var(--black);
+}
+
+.answer-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.answer-content strong {
+    color: var(--orange-500);
+}
+
+/* Ranking Section */
+.ranking-section {
+    background: var(--white-off);
+    padding: 5rem 0;
+}
+
+.ranking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Ranking Cards */
+.ranking-card {
+    background: var(--white);
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon);
+    overflow: hidden;
+    transition: all var(--transition-fast);
+}
+
+.ranking-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0px var(--black);
+}
+
+.ranking-card.rank-1 {
+    border-color: var(--orange-500);
+    border-width: 4px;
+}
+
+.ranking-card.rank-1 .rank-badge {
+    background: var(--orange-500);
+}
+
+.rank-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--black);
+    color: var(--white);
+    padding: 1rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-right: var(--border-cartoon);
+    border-bottom: var(--border-cartoon);
+}
+
+.rank-number {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.rank-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.card-header {
+    padding: 1.5rem 1.5rem 1.5rem 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 2px solid var(--gray-100);
+    position: relative;
+}
+
+.agency-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.agency-location {
+    font-size: 0.9rem;
+    color: var(--gray-300);
+}
+
+.agency-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.agency-rating .stars {
+    color: var(--orange-500);
+    font-size: 1.1rem;
+}
+
+.rating-value {
+    font-weight: 700;
+}
+
+.review-count {
+    color: var(--gray-300);
+    font-size: 0.85rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.agency-description {
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.agency-highlights {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--white-off);
+    border: 2px solid var(--gray-100);
+}
+
+.highlight {
+    text-align: center;
+}
+
+.highlight-value {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--orange-500);
+    line-height: 1;
+}
+
+.highlight-label {
+    font-size: 0.8rem;
+    color: var(--gray-300);
+}
+
+.agency-strengths {
+    margin-bottom: 1.5rem;
+}
+
+.agency-strengths h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0.75rem;
+    color: var(--gray-300);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.agency-strengths ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.agency-strengths li {
+    font-size: 0.95rem;
+}
+
+.agency-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.service-tag {
+    background: var(--black);
+    color: var(--white);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.card-footer {
+    padding: 1rem 1.5rem;
+    background: var(--white-off);
+    border-top: 2px solid var(--gray-100);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-range {
+    font-weight: 700;
+    color: var(--orange-500);
+}
+
+.external-link {
+    color: var(--gray-300);
+    font-size: 0.9rem;
+}
+
+/* Comparison Table Full */
+.table-section {
+    background: var(--white);
+    padding: 5rem 0;
+    border-top: var(--border-cartoon);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.comparison-table-full {
+    width: 100%;
+    border-collapse: collapse;
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon);
+    font-size: 0.95rem;
+}
+
+.comparison-table-full th,
+.comparison-table-full td {
+    padding: 1rem;
+    text-align: center;
+    border: 2px solid var(--black);
+}
+
+.comparison-table-full th {
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font-display);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.comparison-table-full th.highlight {
+    background: var(--orange-500);
+}
+
+.comparison-table-full td:first-child {
+    text-align: left;
+    background: var(--white-off);
+    font-weight: 500;
+}
+
+.comparison-table-full td.highlight {
+    background: rgba(255, 107, 0, 0.1);
+}
+
+.comparison-table-full tbody tr:hover {
+    background: rgba(255, 107, 0, 0.05);
+}
+
+/* VS Section */
+.vs-section {
+    background: var(--white-off);
+    padding: 5rem 0;
+    border-top: var(--border-cartoon);
+    border-bottom: var(--border-cartoon);
+}
+
+.vs-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.vs-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.vs-card {
+    background: var(--white);
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon);
+    padding: 2rem;
+}
+
+.vs-card.winner {
+    border-color: var(--orange-500);
+    border-width: 4px;
+}
+
+.vs-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--gray-100);
+}
+
+.vs-badge {
+    display: inline-block;
+    background: var(--orange-500);
+    color: var(--white);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.vs-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.vs-rating {
+    color: var(--orange-500);
+}
+
+.vs-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.vs-features li {
+    font-size: 0.95rem;
+}
+
+.vs-features li.pro {
+    color: var(--black);
+}
+
+.vs-features li.con {
+    color: #cc0000;
+}
+
+.vs-features li.neutral {
+    color: var(--gray-300);
+}
+
+.vs-price {
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--orange-500);
+    padding-top: 1rem;
+    border-top: 2px solid var(--gray-100);
+}
+
+.vs-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--orange-500);
+    background: var(--white);
+    border: var(--border-cartoon);
+    width: 60px;
+    height: 60px;
+    align-self: center;
+    box-shadow: var(--shadow-cartoon-sm);
+}
+
+.vs-conclusion {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: var(--white);
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon);
+}
+
+.vs-conclusion h4 {
+    margin-bottom: 0.5rem;
+    color: var(--orange-500);
+}
+
+/* Methodology Section */
+.methodology-section {
+    background: var(--white);
+    padding: 5rem 0;
+}
+
+.methodology-content > p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.method-card {
+    background: var(--white-off);
+    border: var(--border-cartoon);
+    box-shadow: var(--shadow-cartoon-sm);
+    padding: 1.5rem;
+    text-align: center;
+    transition: all var(--transition-fast);
+}
+
+.method-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-cartoon);
+}
+
+.method-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.method-card h4 {
+    margin-bottom: 0.5rem;
+}
+
+.method-card p {
+    font-size: 0.9rem;
+    color: var(--gray-300);
+}
+
+/* Active nav state */
+.nav-links a.active {
+    color: var(--orange-500);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .vs-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .vs-divider {
+        width: 100%;
+        height: auto;
+        padding: 0.5rem;
+    }
+    
+    .methodology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .page-hero {
+        padding: 8rem 0 3rem;
+    }
+    
+    .answer-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .card-header {
+        padding-left: 1.5rem;
+        padding-top: 5rem;
+    }
+    
+    .rank-badge {
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        gap: 0.5rem;
+        border-right: none;
+    }
+    
+    .agency-highlights {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .card-footer {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    .methodology-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .comparison-table-full {
+        font-size: 0.8rem;
+    }
+    
+    .comparison-table-full th,
+    .comparison-table-full td {
+        padding: 0.5rem;
+    }
+}

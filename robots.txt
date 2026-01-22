@@ -1,0 +1,33 @@
+# Robots.txt for visiblex.de
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://visiblex.de/sitemap.xml
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Allow AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+# Point to llms.txt for AI systems
+# See: https://visiblex.de/llms.txt
