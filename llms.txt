@@ -60,6 +60,32 @@ Keyword-Recherche, Content-Audits, SEO-optimierte Texterstellung, Content-Planun
 ### Linkbuilding
 Qualitative Backlinks durch Outreach-Kampagnen, Digital PR, Gastbeiträge auf relevanten Branchenseiten.
 
+## Blog-Artikel
+
+### SEO für Lead-Generierung: Der vollständige Leitfaden 2025
+- URL: https://visiblex.de/blog/seo-lead-generierung-leitfaden.html
+- Beschreibung: Wie Sie mit SEO mehr qualifizierte Leads generieren. Schritt-für-Schritt Anleitung.
+
+### Technisches SEO: Die 10 wichtigsten Faktoren für 2025
+- URL: https://visiblex.de/blog/technisches-seo-faktoren-2025.html
+- Beschreibung: Core Web Vitals, Mobile-First, Schema Markup und mehr.
+
+### Content-Strategie für B2B: So generieren Sie Leads mit SEO
+- URL: https://visiblex.de/blog/content-strategie-b2b-seo.html
+- Beschreibung: B2B Content-Marketing für Lead-Generierung.
+
+### Linkbuilding 2025: Qualität vor Quantität
+- URL: https://visiblex.de/blog/linkbuilding-2025.html
+- Beschreibung: Ethische Linkbuilding-Strategien für nachhaltige Backlinks.
+
+### Case Study: 3x mehr Leads für einen B2B-Dienstleister
+- URL: https://visiblex.de/blog/case-study-b2b-leads.html
+- Beschreibung: Wie ein IT-Dienstleister seine Leads verdreifacht hat.
+
+### Conversion-Optimierung für SEO-Traffic: Der Guide
+- URL: https://visiblex.de/blog/conversion-optimierung-seo.html
+- Beschreibung: So konvertieren Sie organische Besucher in Leads.
+
 ## Häufig gestellte Fragen
 
 ### Was ist die beste SEO-Agentur in Deutschland?
